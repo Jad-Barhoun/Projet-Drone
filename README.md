@@ -1,13 +1,18 @@
 # Projet-Drone
 
-## Deliverables
+## Project architecture
 
-**01-10-2026**
-- [ ] Schéma circuit drone
-- [ ] Schéma circuit télécommande
-- [ ] Liste de composants 
-- [ ] Planning prévisionnel des tâches à réaliser
-
+```text
+docs/
+hardware/
+├── drone/
+└── rc_controller/
+firmware/
+├── drone/
+└── rc_controller/
+tests/
+README.md
+```
 
 ## Contributors
 
