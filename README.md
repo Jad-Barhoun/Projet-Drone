@@ -6,10 +6,10 @@
 docs/
 hardware/
 ├── drone/
-└── rc_controller/
+└── radio_controller/
 firmware/
 ├── drone/
-└── rc_controller/
+└── radio_controller/
 tests/
 README.md
 ```
