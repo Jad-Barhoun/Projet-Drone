@@ -1,0 +1,31 @@
+site_name: Projet-Drone
+site_description: Mini drone FPV et sa télécommande - Polytech Paris-Saclay (ET5)
+site_url: https://jad-barhoun.github.io/Projet-Drone/
+repo_url: https://github.com/Jad-Barhoun/Projet-Drone
+edit_uri: edit/main/docs/
+
+nav:
+  - Accueil: index.md
+  - Matériel:
+      - Drone: hardware/drone.md
+      - Télécommande: hardware/radio-controller.md
+      - Composants: hardware/components.md
+  - Logiciel embarqué: firmware.md
+  - Tests: tests.md
+
+
+plugins:
+  - search:
+      lang: fr
+
+theme:
+  name: null
+  custom_dir: cinder
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - css/custom.css
