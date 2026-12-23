@@ -13,7 +13,10 @@
 ### À faire
 
 - Assembler les PCBs test du drone et de la RC
+- Etablir les procédures de test du PCB de la drone et de la RC
+- Préparation des firmwares du drone et de la RC
 - Tester les microcontrôleurs et les modules radio.
 - Tester la centrale inertielle et les moteurs, mesurer la portance.
-- Placer les composants sur le PCB en tenant compte de l'équilibre des masses.
-- Router les PCB du drone et de la télécommande.
+- Ajouter des licenses Hardware/Firmware/Documentation/Projet
+- Etablir un planning prévisionnel pour janvier 2027
+
