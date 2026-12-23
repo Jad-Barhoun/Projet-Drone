@@ -13,6 +13,8 @@ nav:
   - Logiciel embarqué: firmware.md
   - Modélisation et commande: physics.md
   - Tests: tests.md
+  - Progress: progress.md
+  - Contribution: contributing.md
 
 
 plugins:
