@@ -8,7 +8,7 @@
 - Schéma du drone redessiné avec les nouveaux composants.
 - Convention d'orientation des LED choisie.
 - STM32G031K8 retenu pour la télécommande, et schéma conçu.
-- Shématic et routage des PCBs test de la Drone et de la RC <span style="color: red;"> (Il faut changer le régulateur de tension et ajouter des pins pour les différentes signaux sur celui de la RC) </span>
+- Shématic et routage des PCBs test de la Drone et de la RC <span style="color: red;"> (Il faut changer le régulateur de tension et ajouter des pins pour les différents signaux sur celui de la RC) </span>
 
 ### À faire
 
