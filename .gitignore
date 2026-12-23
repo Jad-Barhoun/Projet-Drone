@@ -70,3 +70,6 @@ Testing/
 
 # MkDocs build output
 site/
+
+# Third-party Altium libraries
+hardware/PCB_Drone_Test/Libraries/
