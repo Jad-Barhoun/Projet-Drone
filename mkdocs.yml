@@ -11,6 +11,7 @@ nav:
       - Télécommande: hardware/radio-controller.md
       - Composants: hardware/components.md
   - Logiciel embarqué: firmware.md
+  - Modélisation et commande: physics.md
   - Tests: tests.md
 
 
