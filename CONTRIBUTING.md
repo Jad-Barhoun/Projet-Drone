@@ -23,6 +23,17 @@ Use simple and descriptive branch names, for example:
 `radio-communication`
 `battery-measurement`
 
+## Language Policy
+
+English is the working language of this repository, so that everyone can read, review and reuse the work.
+
+* Write all **documentation** in English, including the MkDocs site, the README and the text on schematics.
+* Write **code** in English: file names, variable and function names, and comments.
+* Write **commit messages, branch names, Issues and Pull Requests** in English.
+* Use the same technical terms everywhere (for example `IMU`, `radio controller`, `flyback diode`).
+* Team discussions outside the repository can be in French, but record important decisions in English in the repository.
+* If you find content in French, translate it or open an Issue.
+
 ## External contributions
 
 Contributions from people outside the project team are welcome through Pull Requests. Please describe what was changed, why, and how it was tested.
