@@ -1,8 +1,8 @@
-# Logiciel embarqué
+# Embedded software
 
-Le code embarqué n'est pas encore dans le dépôt. Les tests des microcontrôleurs sont à faire.
+The embedded code is not in the repository yet. The microcontroller tests are still to be done.
 
-## Arborescence prévue
+## Planned directory tree
 
     firmware/
     ├── drone/

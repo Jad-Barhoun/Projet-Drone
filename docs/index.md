@@ -1,35 +1,35 @@
 # Projet-Drone
 
-Un mini drone FPV et sa télécommande, conçus dans le cadre d'un projet ET5 à Polytech Paris-Saclay.
+A mini FPV drone and its radio controller, designed as part of an ET5 project at Polytech Paris-Saclay.
 
-## Vue d'ensemble
+## Overview
 
-| Sous-système | Microcontrôleur | Composants principaux |
+| Subsystem | Microcontroller | Main components |
 |---|---|---|
-| [Drone](hardware/drone.md) | STM32F411RET6 | Centrale inertielle LSM6DSO16ISTR, radio nRF24L01+, 4 moteurs à balais |
-| [Télécommande](hardware/radio-controller.md) | STM32G031K8 | Radio nRF24L01+, 2 joysticks, 6 boutons |
+| [Drone](hardware/drone.md) | STM32F411RET6 | LSM6DSO16ISTR IMU, nRF24L01+ radio, 4 brushed motors |
+| [Radio controller](hardware/radio-controller.md) | STM32G031K8 | nRF24L01+ radio, 2 joysticks, 6 buttons |
 
-## État du projet
+## Project status
 
-| Élément | État |
+| Item | Status |
 |---|---|
-| Schéma électrique du drone | Brouillon v0.1.0 |
-| Schéma électrique de la télécommande | Brouillon v0.1.0 |
-| PCB de test (projet Altium) | Présent dans le dépôt |
-| Tests des microcontrôleurs et des modules radio | À faire |
-| Tests de la centrale inertielle, des moteurs et de la portance | À faire |
-| Routage du PCB final | À faire |
+| Drone electrical schematic | Draft v0.1.0 |
+| Radio controller electrical schematic | Draft v0.1.0 |
+| Test PCB (Altium project) | Present in the repository |
+| Microcontroller and radio module tests | To do |
+| IMU, motor and lift tests | To do |
+| Final PCB routing | To do |
 
-## Organisation du dépôt
+## Repository layout
 
-    docs/        # Cette documentation
-    hardware/    # Schémas, PCB de test, liste des composants
-    mkdocs.yml   # Configuration du site
+    docs/        # This documentation
+    hardware/    # Schematics, test PCB, component list
+    mkdocs.yml   # Site configuration
 
-## Équipe
+## Team
 
 - Jad BARHOUN
 - Abdallah EL-CHEIKH
 - Nour-El-Dine MAKHLOUF
 
-**Encadrant :** Charly PECQUEUX-GUÉZÉNEC
+**Supervisor:** Charly PECQUEUX-GUÉZÉNEC

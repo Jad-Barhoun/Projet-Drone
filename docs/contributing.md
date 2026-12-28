@@ -1,11 +1,11 @@
-# Contribuer
+# Contributing
 
-- Utiliser les **Issues** pour décrire les tâches, bugs, idées et tests, et s'assigner avant de commencer.
-- Créer une **branche** pour les changements importants (par exemple `imu-driver` ou `motor-test`).
-- Faire des commits réguliers avec des messages courts et explicites.
-- **Tester** son travail avant de fermer une issue.
-- Mettre à jour la **documentation** quand un changement modifie la construction ou l'utilisation du système.
+- Use **Issues** to describe tasks, bugs, ideas and tests, and assign yourself before starting.
+- Create a **branch** for important changes (for example `imu-driver` or `motor-test`).
+- Make regular commits with short, explicit messages.
+- **Test** your work before closing an issue.
+- Update the **documentation** when a change affects how the system is built or used.
 
-Voir [CONTRIBUTING.md](https://github.com/Jad-Barhoun/Projet-Drone/blob/main/CONTRIBUTING.md) et le [code de conduite](https://github.com/Jad-Barhoun/Projet-Drone/blob/main/CODE_OF_CONDUCT.md) (en anglais).
+See [CONTRIBUTING.md](https://github.com/Jad-Barhoun/Projet-Drone/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/Jad-Barhoun/Projet-Drone/blob/main/CODE_OF_CONDUCT.md) (in English).
 
-Le thème du site est [Cinder](https://github.com/chrissimpkins/cinder), repris du template MkDocs du cours.
+The site theme is [Cinder](https://github.com/chrissimpkins/cinder), taken from the course's MkDocs template.

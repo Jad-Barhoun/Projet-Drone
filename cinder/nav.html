@@ -51,7 +51,7 @@
                     {%- if 'search' in config['plugins'] and not config.theme.disable_nav_search %}
                     <li>
                         <a href="#" data-toggle="modal" data-target="#mkdocs_search_modal">
-                            <i class="fas fa-search"></i> Rechercher
+                            <i class="fas fa-search"></i> Search
                         </a>
                     </li>
                     {%- endif %}
@@ -61,12 +61,12 @@
                     {%- if page and (page.next_page or page.previous_page) and not config.theme.disable_nav_previous_next %}
                     <li {% if not page.previous_page %}class="disabled"{% endif %}>
                         <a rel="prev" {% if page.previous_page %}href="{{ page.previous_page.url|url }}"{% endif %}>
-                            <i class="fas fa-arrow-left"></i> Précédent
+                            <i class="fas fa-arrow-left"></i> Previous
                         </a>
                     </li>
                     <li {% if not page.next_page %}class="disabled"{% endif %}>
                         <a rel="next" {% if page.next_page %}href="{{ page.next_page.url|url }}"{% endif %}>
-                            Suivant <i class="fas fa-arrow-right"></i>
+                            Next <i class="fas fa-arrow-right"></i>
                         </a>
                     </li>
                     {%- endif %}
@@ -77,13 +77,13 @@
                     <li>
                         <a href="{{ page.edit_url }}">
                             {%- if config.repo_name == 'GitHub' -%}
-                            <i class="fab fa-github"></i> Modifier sur {{ config.repo_name }}
+                            <i class="fab fa-github"></i> Edit on {{ config.repo_name }}
                             {%- elif config.repo_name == 'Bitbucket' -%}
-                            <i class="fab fa-bitbucket"></i> Modifier sur {{ config.repo_name }}
+                            <i class="fab fa-bitbucket"></i> Edit on {{ config.repo_name }}
                             {%- elif config.repo_name == 'GitLab' -%}
-                            <i class="fab fa-gitlab"></i> Modifier sur {{ config.repo_name }}
+                            <i class="fab fa-gitlab"></i> Edit on {{ config.repo_name }}
                             {%- else -%}
-                            Modifier sur {{ config.repo_name }}
+                            Edit on {{ config.repo_name }}
                             {%- endif -%}
                         </a>
                     </li>

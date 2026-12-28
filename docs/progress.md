@@ -1,22 +1,22 @@
-# Avancement
+# Progress
 
 ## 23/12/2026
 
-### Travail réalisé
+### Work completed
 
-- Microcontrôleur du drone remplacé par le STM32F411RET6, centrale inertielle par la LSM6DSO16ISTR.
-- Schéma du drone redessiné avec les nouveaux composants.
-- Convention d'orientation des LED choisie.
-- STM32G031K8 retenu pour la télécommande, et schéma conçu.
-- Shématic et routage des PCBs test de la Drone et de la RC <span style="color: red;"> (Il faut changer le régulateur de tension et ajouter des pins pour les différents signaux sur celui de la RC) </span>
+- Drone microcontroller replaced with the STM32F411RET6, IMU with the LSM6DSO16ISTR.
+- Drone schematic redrawn with the new components.
+- LED orientation convention chosen.
+- STM32G031K8 selected for the radio controller, and schematic designed.
+- Schematic and routing of the drone and RC test PCBs <span style="color: red;"> (The voltage regulator must be changed and pins for the different signals must be added on the RC one) </span>
 
-### À faire
+### To do
 
-- Assembler les PCBs test du drone et de la RC
-- Etablir les procédures de test du PCB de la drone et de la RC
-- Préparation des firmwares du drone et de la RC
-- Tester les microcontrôleurs et les modules radio.
-- Tester la centrale inertielle et les moteurs, mesurer la portance.
-- Ajouter des licenses Hardware/Firmware/Documentation/Projet
-- Etablir un planning prévisionnel pour janvier 2027
+- Assemble the drone and RC test PCBs
+- Establish the test procedures for the drone and RC PCB
+- Prepare the drone and RC firmware
+- Test the microcontrollers and the radio modules.
+- Test the IMU and the motors, measure the lift.
+- Add Hardware/Firmware/Documentation/Project licenses
+- Establish a provisional schedule for January 2027
 

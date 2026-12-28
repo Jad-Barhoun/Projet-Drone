@@ -1,9 +1,9 @@
 # Tests
 
-| Test | État | Résultat |
+| Test | Status | Result |
 |---|---|---|
-| Microcontrôleurs du drone et de la télécommande (programmes simples) | À faire | |
-| Modules radio | À faire | |
-| Mesures de la centrale inertielle LSM6DSO16ISTR | À faire | |
-| Moteurs | À faire | |
-| Portance des moteurs | À faire | |
+| Drone and radio controller microcontrollers (simple programs) | To do | |
+| Radio modules | To do | |
+| LSM6DSO16ISTR IMU measurements | To do | |
+| Motors | To do | |
+| Motor lift | To do | |
