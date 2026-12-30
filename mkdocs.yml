@@ -12,7 +12,9 @@ nav:
       - Components: hardware/components.md
   - Embedded software: firmware.md
   - Modeling and control: physics.md
-  - Tests: tests.md
+  - Tests:
+      - Overview: tests.md
+      - Propulsion test bench: propulsion-test-bench.md
   - Progress: progress.md
   - Contributing: contributing.md
 
